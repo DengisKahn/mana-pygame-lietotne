@@ -1,2 +1,2 @@
-print(&#39;Sveika, pasaule! Drīz te būs
-mans pygame spēle.&#39;)
+print("Sveika, pasaule! Drīz te būs
+mans pygame spēle.")
